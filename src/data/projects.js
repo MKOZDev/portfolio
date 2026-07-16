@@ -1,6 +1,5 @@
-export const projectsItems = [
+const rawProjects = [
   {
-    id: "1",
     title: "Prescoph",
     description:
       "Strona firmy zajmującej się zarządzaniem wierzytelnościami i obsługą należności dla klientów biznesowych.",
@@ -9,16 +8,22 @@ export const projectsItems = [
     link: "https://www.prescoph.com/",
   },
   {
-    id: "2",
     title: "Carp Gate",
     description:
       "Sklep internetowy z artykułami wędkarskimi, oferujący sprzęt i akcesoria dla wędkarzy na różnym poziomie zaawansowania.",
     image: "carpgate.png",
-    tech: ["Next.js", "Tailwind CSS", "Wordpress", "WooCommerce", "REST API"],
+    tech: ["Next.js", "Tailwind CSS", "WooCommerce", "REST API"],
     link: "https://carpgate.com/",
   },
   {
-    id: "3",
+    title: "Corezano",
+    description:
+      "Sklep internetowy z komponentami PC — karty graficzne i procesory.",
+    image: "corezano.png",
+    tech: ["Next.js", "Tailwind CSS", "WooCommerce", "GraphQL", "TypeScript"],
+    link: "https://corezano.eu/",
+  },
+  {
     title: "Body Balans Massage",
     description: "Strona internetowa dla salonu masażu",
     image: "bodybalans.png",
@@ -26,7 +31,6 @@ export const projectsItems = [
     link: "https://bodybalansmassage.nl/",
   },
   {
-    id: "4",
     title: "Słowa na papierze",
     description: "Strona internetowa dla osoby, która oferuje pomoc naukową.",
     image: "slowanaczasie2.png",
@@ -34,3 +38,8 @@ export const projectsItems = [
     link: "https://slowanapapierze.pl/",
   },
 ];
+
+export const projectsItems = rawProjects.map((project, index) => ({
+  id: String(index + 1),
+  ...project,
+}));
