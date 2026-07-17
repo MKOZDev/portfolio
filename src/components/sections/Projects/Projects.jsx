@@ -33,6 +33,7 @@ export default function Projects() {
                   height={342}
                   alt=""
                   priority
+                  unoptimized={item.unoptimized}
                 />
                 <div className="text-center flex flex-col grow p-8 max-sm:p-4">
                   <div className="flex flex-wrap gap-2 mb-4">

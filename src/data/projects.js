@@ -22,6 +22,7 @@ const rawProjects = [
     image: "corezano.png",
     tech: ["Next.js", "Tailwind CSS", "WooCommerce", "GraphQL", "TypeScript"],
     link: "https://corezano.eu/",
+    unoptimized: true,
   },
   {
     title: "Body Balans Massage",
